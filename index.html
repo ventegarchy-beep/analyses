@@ -106,7 +106,7 @@ footer{margin-top:28px;border-top:1px solid var(--border);padding-top:14px;font-
  <img class="rab n" src="https://rabbittrader.fr/lapin-n.webp" alt="Lapin neutre" width="84" height="84" loading="lazy">
  <div class="right"><div class="note">6,1<small>/10</small></div><div class="bar"><i style="width:61%"></i></div><span class="lap n">Neutre</span></div>
  <div class="title">Un exercice record, un cours qui doute encore</div><div class="links"><a class="lk" href="https://rabbittrader.substack.com/p/derichebourg-un-exercice-record">Lire sur Substack</a><a class="lk2" href="/derichebourg-dbg-04-12-2026">Analyse complète</a></div></div><div class="card" onclick="if(!event.target.closest('a'))location.href='https://rabbittrader.substack.com/p/parrot-les-drones-militaires-portent'"><div><div class="name">Parrot<small>PARRO</small></div>
- <div class="meta"><span class="date">03/12/2026</span><span class="sect">Industrie et énergie</span></div></div>
+ <div class="meta"><span class="date">03/12/2026, mise à jour 10/12</span><span class="sect">Industrie et énergie</span></div></div>
  <img class="rab n" src="https://rabbittrader.fr/lapin-n.webp" alt="Lapin neutre" width="84" height="84" loading="lazy">
  <div class="right"><div class="note">5,6<small>/10</small></div><div class="bar"><i style="width:56%"></i></div><span class="lap n">Neutre</span></div>
  <div class="title">Les drones militaires portent la croissance, le cours ne suit pas</div><div class="links"><a class="lk" href="https://rabbittrader.substack.com/p/parrot-les-drones-militaires-portent">Lire sur Substack</a><a class="lk2" href="/parrot-parro-03-12-2026">Analyse complète</a></div></div><div class="card" onclick="if(!event.target.closest('a'))location.href='https://rabbittrader.substack.com/p/dbv-technologies-accepte-par-la-fda'"><div><div class="name">DBV Technologies<small>DBV</small></div>
@@ -276,6 +276,7 @@ const A=[
 ['2026-10-16','Median Technologies','ALMDT','bio',6.0,'x','Tout est autorisé, rien n\'est encore facturé','median-technologies-tout-est-autorise']
 ].map(r=>({d:r[0],nom:r[1],tk:r[2],s:r[3],note:r[4],lap:r[5],t:r[6],u:P+r[7],f:F[r[7]]?'/'+F[r[7]]:'',ex:r[8]||[]}));
 const LAP={h:'Haussier',n:'Neutre',b:'Baissier',x:'Avant le lapin'};
+const MJ={PARRO:'10/12',SOI:'14/12',AL2SI:'17/12'};
 let sort='date',lap='all',q='';
 const fr=d=>d.split('-').reverse().join('/');
 const nf=n=>n.toFixed(1).replace('.',',');
@@ -283,7 +284,7 @@ function card(a){
  const ex=a.ex.length?`<div class="extra">Aussi : ${a.ex.map(e=>`<a href="${P+e[1]}">${e[0]}</a>`).join(' · ')}</div>`:'';
  const links=`<div class="links"><a class="lk" href="${a.u}">Lire sur Substack</a>${a.f?`<a class="lk2" href="${a.f}">Analyse complète</a>`:''}</div>`;
  return `<div class="card" onclick="if(!event.target.closest('a'))location.href='${a.u}'"><div><div class="name">${a.nom}<small>${a.tk}</small></div>
- <div class="meta"><span class="date">${fr(a.d)}</span><span class="sect">${S[a.s]}</span></div></div>
+ <div class="meta"><span class="date">${fr(a.d)}${MJ[a.tk]?', mise à jour '+MJ[a.tk]:''}</span><span class="sect">${S[a.s]}</span></div></div>
  ${a.lap!=='x'?`<img class="rab ${a.lap}" src="https://rabbittrader.fr/lapin-${a.lap}.webp" alt="Lapin ${LAP[a.lap].toLowerCase()}" width="84" height="84" loading="lazy">`:''}
  <div class="right"><div class="note">${nf(a.note)}<small>/10</small></div><div class="bar"><i style="width:${a.note*10}%"></i></div><span class="lap ${a.lap}">${LAP[a.lap]}</span></div>
  <div class="title">${a.t}</div>${ex}${links}</div>`}
