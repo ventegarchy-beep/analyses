@@ -27,6 +27,7 @@
 .ckl .ok{background:rgba(143,184,154,.18);color:var(--green)}.ckl .ko{background:rgba(220,150,139,.18);color:var(--red)}
 .ckl .qm{background:rgba(214,189,132,.18);color:var(--yellow)}.ckl .na{background:var(--sur2);color:var(--muted)}
 .co p{margin:0 0 8px}
+.chartbox{background:transparent!important;padding:0!important;border:1px solid var(--border)!important}
 .pcgrid{grid-template-columns:1fr 1fr!important}.lgrid{grid-template-columns:1fr 1fr!important}
 @media(max-width:700px){.pcgrid,.lgrid{grid-template-columns:1fr!important}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Money management : gérer ses lignes, ses plus-values et ses enveloppes", "description": "Guide money management : combien de lignes, taille de position, entrer et sortir par morceaux, ramener son PRU à zéro, phases de Weinstein, PEA, PEA-PME et CTO.", "inLanguage": "fr-FR", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Person", "name": "Rabbit_Trader", "url": "https://rabbittrader.fr/"}, "publisher": {"@type": "Organization", "name": "Rabbit_Trader", "url": "https://rabbittrader.fr/"}, "mainEntityOfPage": "https://rabbittrader.fr/guide-money-management-bourse", "image": "https://rabbittrader.fr/guide-money-management-bourse.jpg"}</script></head><body><div class="wrap">
@@ -36,45 +37,47 @@
 <div class="hmeta-line">Décembre 2026 · guide pédagogique pour l'investisseur particulier en actions françaises · principes généraux, à adapter à sa situation</div>
 <ul class="hthesis">
 <li><b>Pourquoi ce guide</b> : la plupart des particuliers passent des heures à choisir une action, et quelques secondes à décider combien en acheter et quand en sortir. La gestion des positions compte pourtant au moins autant que le choix des titres : c'est elle qui permet à un portefeuille de survivre à ses erreurs.</li>
-<li><b>Les outils</b> : une taille de ligne calculée avant d'acheter, des entrées et des sorties par morceaux, un repère de tendance simple (la moyenne à 30 semaines de Weinstein), et la bonne enveloppe pour chaque usage.</li>
+<li><b>Les outils</b> : un poids plafonné pour chaque ligne, des entrées et des sorties par morceaux, un repère de tendance simple (la moyenne à 30 semaines de Weinstein), et la bonne enveloppe pour chaque usage.</li>
 <li><b>L'objectif</b> : laisser courir ce qui marche, couper ce qui ne marche plus, et éviter qu'une seule ligne décide du sort de tout le portefeuille.</li>
 </ul>
 <div class="hdata">
-<div>📏 Risque par ligne : <b>1 à 2 %</b> du portefeuille</div>
+<div>📏 Poids par ligne : <b>10 %</b> au plus, <b>5 %</b> avec 20 lignes</div>
 <div>🧺 Nombre de lignes : <b>une dizaine à une vingtaine</b></div>
 <div>📈 Repère de tendance : <b>moyenne à 30 semaines</b></div>
 <div>🧾 PEA : exonéré d'impôt après <b>5 ans</b>, prélèvements sociaux de <b>18,6 %</b></div>
 </div>
 <div class="disc">Ne constitue pas un conseil en investissement. Investir comporte un risque de perte en capital.</div>
 <div class="hhold">L'auteur détient des titres Nanobiotix et Vusion, cités en exemple, et ne détient pas de titres Exel Industries, à la date de publication.</div>
-</div><div class="abo"><p>Recevoir le prochain guide ou la prochaine analyse par mail<small>Gratuit, désabonnement en un clic.</small></p><a class="abob" href="https://rabbittrader.substack.com/subscribe?utm_source=guide&utm_campaign=MM">S’abonner</a></div>
+</div><div class="abo"><p>Recevoir les prochaines analyses par mail<small>Gratuit, désabonnement en un clic.</small></p><a class="abob" href="https://rabbittrader.substack.com/subscribe?utm_source=guide&utm_campaign=MM">S’abonner</a></div>
 
 <div class="sec"><h2 class="stitle">1. Combien de lignes, et quelle architecture</h2>
 <p>Une seule ligne expose des années d'épargne à une seule mauvaise nouvelle. Cinquante lignes dépassent ce qu'un particulier peut suivre : les résultats, les assemblées et les graphiques finissent par être négligés, et le portefeuille réplique l'indice avec plus de frais. Entre les deux, <b>une dizaine à une vingtaine de lignes</b> est ce qu'un particulier peut suivre sérieusement : lire les communiqués, regarder le graphique chaque semaine, savoir pourquoi il détient chaque titre.</p>
 <div class="steps">
-<div class="step"><span class="sn">SOCLE</span><b>Un ou deux ETF</b><p>Un ETF actions monde ou Europe éligible au PEA. Il porte la croissance de long terme sans demander de suivi.</p><span class="sx">la moitié ou plus</span></div>
-<div class="step"><span class="sn">CŒUR</span><b>Les convictions</b><p>Une dizaine de valeurs analysées, avec une thèse écrite, un catalyseur et un niveau de sortie.</p><span class="sx">l'essentiel du reste</span></div>
-<div class="step"><span class="sn">SATELLITE</span><b>Les paris</b><p>Biotechs avant résultats cliniques, retournements, micro-caps. Petites lignes, perte totale acceptée d'avance.</p><span class="sx">une petite part</span></div>
+<div class="step"><span class="sn">SOCLE</span><b>Deux ETF</b><p>Par exemple un ETF Monde et un ETF Europe éligibles au PEA. Ils portent la croissance de long terme sans demander de suivi.</p><span class="sx">deux lignes du portefeuille</span></div>
+<div class="step"><span class="sn">CŒUR</span><b>Les convictions</b><p>Une dizaine de valeurs analysées, avec une thèse écrite, un catalyseur et un niveau de sortie.</p><span class="sx">5 à 10 % par ligne</span></div>
+<div class="step"><span class="sn">SATELLITE</span><b>Les paris</b><p>Biotechs avant résultats cliniques, retournements, micro-caps. Petites lignes, perte totale acceptée d'avance.</p><span class="sx">petites lignes</span></div>
 </div>
-<p class="note">Les proportions sont des ordres de grandeur, pas une règle : elles dépendent de l'âge, des revenus, de l'horizon et de la tolérance au risque de chacun. Le principe, lui, ne change pas : ce qui demande le plus de suivi doit peser le moins.</p>
+<p class="note">Repère simple : avec dix lignes, aucune ne dépasse 10 % du portefeuille ; avec vingt, 5 % au plus. Ce sont des ordres de grandeur, à adapter à l'âge, aux revenus, à l'horizon et à la tolérance au risque de chacun. Le principe ne change pas : ce qui demande le plus de suivi doit peser le moins.</p>
 </div>
 
-<div class="sec"><h2 class="stitle">2. La taille d'une ligne se calcule avant d'acheter</h2>
-<p>Avant d'acheter, une question compte plus que toutes les autres : <b>combien j'accepte de perdre si j'ai tort</b>. On fixe d'abord ce montant, souvent 1 à 2 % du portefeuille par ligne, puis le niveau où la thèse est invalidée, et la taille en découle.</p>
+<div class="sec"><h2 class="stitle">2. Le poids d'une ligne se décide avant d'acheter</h2>
+<p>Plafonner chaque ligne, c'est décider à l'avance ce qu'une erreur peut coûter au portefeuille entier. Avec une ligne à 10 %, une baisse de 20 % sur le titre, le niveau où l'on commence à réexaminer sérieusement sa thèse, coûte 2 % du portefeuille. C'est ce que les manuels appellent le risque par ligne : non pas le poids de la ligne, mais ce qu'elle peut faire perdre si l'on se trompe.</p>
 <div class="tblw"><table class="tbl"><colgroup><col style="width:52%"><col style="width:48%"></colgroup>
 <tr><th>Exemple</th><th class="num">Calcul</th></tr>
 <tr><td>Portefeuille</td><td class="num">20 000 €</td></tr>
-<tr><td>Risque accepté sur la ligne : 1 %</td><td class="num">200 €</td></tr>
-<tr><td>Cours d'achat, puis niveau d'invalidation sous le support</td><td class="num">20,00 € puis 17,00 €</td></tr>
-<tr><td>Perte par action si le niveau est touché</td><td class="num">3,00 €</td></tr>
-<tr><td><b>Nombre d'actions : 200 € / 3,00 €</b></td><td class="num"><b>66 actions, soit 1 320 €</b></td></tr>
+<tr><td>Ligne plafonnée à 10 %</td><td class="num">2 000 €</td></tr>
+<tr><td>Le titre baisse de 20 %, on réexamine la thèse</td><td class="num">−400 €, soit −2 % du portefeuille</td></tr>
+<tr><td>Même ligne sur une biotech qui perd 35 % en une séance</td><td class="num">−700 €, soit −3,5 % du portefeuille</td></tr>
+<tr><td><b>Même biotech, ligne réduite à 5 %</b></td><td class="num"><b>−350 €, soit −1,75 % du portefeuille</b></td></tr>
 </table></div>
-<div class="al aw"><b>La liquidité limite aussi la taille.</b> Sur une petite valeur où il s'échange 12 000 € par jour, une ligne de 10 000 € représente presque une séance entière de volume : en cas de mauvaise nouvelle, impossible de sortir sans faire baisser le cours soi-même. Un repère prudent : une ligne qu'on peut vendre en quelques séances sans dépasser une petite fraction du volume quotidien.</div>
-<div class="al ap"><b>Pourquoi le stop ne suffit pas sur une small cap.</b> Le 17/12 au soir, Nanobiotix annonce que la grande étude de phase 3 NANORAY-312 ne terminera la collecte de son critère principal qu'au quatrième trimestre 2028. Le lendemain, le titre ouvre à 23,70 € contre 29,20 € la veille, puis touche 17,75 € en séance. Un ordre à seuil de déclenchement placé à 27 € part à l'ouverture, vers 23,70 € : la perte est environ deux fois et demie celle prévue. Un ordre à plage de déclenchement peut même ne pas être exécuté. Sur un titre exposé à un événement binaire, la taille se calcule donc sur le pire écart d'ouverture plausible, souvent −30 à −50 % pour une biotech, et non sur la distance au stop. C'est le poids de la ligne dans le portefeuille qui limite les dégâts.</div>
+<div class="al aw"><b>La liquidité limite aussi le poids.</b> Sur une petite valeur où il s'échange 12 000 € par jour, une ligne de 10 000 € représente presque une séance entière de volume : en cas de mauvaise nouvelle, impossible de sortir sans faire baisser le cours soi-même. Un repère prudent : une ligne qu'on peut vendre en quelques séances sans dépasser une petite fraction du volume quotidien.</div>
+<div class="al ap"><b>Pourquoi le stop ne suffit pas sur une small cap.</b> Le 17/12 au soir, Nanobiotix annonce que la grande étude de phase 3 NANORAY-312 ne terminera la collecte de son critère principal qu'au quatrième trimestre 2028. Le lendemain, le titre ouvre à 23,70 € contre 29,20 € la veille, touche 17,75 € en séance et clôture à 19,08 €, en baisse de 34,7 %. Un ordre à seuil de déclenchement placé à 27 € part à l'ouverture, vers 23,70 € ; un ordre à plage de déclenchement peut même ne pas être exécuté. Sur un dossier exposé à un événement binaire, c'est le poids de la ligne, réduit à l'avance, qui limite les dégâts, pas l'ordre stop.</div>
 </div>
 
 <div class="sec"><h2 class="stitle">3. Le minimum d'analyse technique : les quatre phases de Weinstein</h2>
-<p>Stan Weinstein a popularisé une lecture très simple, en unité hebdomadaire, autour d'un seul indicateur : la <b>moyenne mobile à 30 semaines</b>. Selon la position du cours et la pente de cette moyenne, une action se trouve dans l'une de quatre phases.</p>
+<p>Stan Weinstein a popularisé une lecture très simple, en unité hebdomadaire, autour d'un seul indicateur : la <b>moyenne mobile à 30 semaines</b>. Selon la position du cours et la pente de cette moyenne, une action se trouve dans l'une de quatre phases. La présentation qui suit est volontairement sommaire et simplifiée : elle donne un cadre de lecture, pas une méthode complète d'analyse technique.</p>
+<div class="chartbox"><img alt="Schéma des quatre phases de Weinstein, avec supports, résistances et moyenne à 30 semaines" src="/guide-mm-schema-weinstein.png"></div>
+<p class="cap">Schéma illustratif, sur un cours fictif : la base (phase 1) se termine par une cassure de sa résistance avec du volume ; l'ancienne résistance devient support lors du repli ; le sommet (phase 3) se termine quand le support cède et que la moyenne se retourne.</p>
 <div class="steps">
 <div class="step"><span class="sn">PHASE 1</span><b>La base</b><p>Après une baisse, le cours oscille autour d'une moyenne qui s'aplatit. Les vendeurs s'épuisent.</p><span class="sx">on surveille</span></div>
 <div class="step"><span class="sn">PHASE 2</span><b>La hausse</b><p>Le cours casse le haut de la base, avec du volume, au-dessus d'une moyenne qui monte.</p><span class="sx">on achète et on garde</span></div>
@@ -86,7 +89,7 @@
 </div>
 
 <div class="sec"><h2 class="stitle">4. Entrer par morceaux</h2>
-<p>Personne n'achète au plus bas. Entrer en plusieurs fois évite de tout engager sur un seul point d'entrée, et laisse de la marge pour ajuster.</p>
+<p>Personne n'achète au plus bas. Entrer en plusieurs fois évite de tout engager sur un seul point d'entrée, et laisse de la marge pour ajuster. Sur les ETF du socle, la forme la plus simple est le <b>DCA</b> (<i>dollar cost averaging</i>), l'investissement programmé : la même somme chaque mois, quel que soit le cours, ce qui lisse le prix d'achat. Sur une action, on entre plutôt par tiers, en suivant le graphique.</p>
 <div class="tblw"><table class="tbl"><colgroup><col style="width:22%"><col style="width:78%"></colgroup>
 <tr><th>Tranche</th><th>Quand</th></tr>
 <tr><td>Premier tiers</td><td>La thèse est écrite et le graphique est en phase 1 tardive ou en début de phase 2 : on prend position.</td></tr>
@@ -100,7 +103,7 @@
 <p>La vente est la décision la plus difficile, parce que personne ne connaît le sommet à l'avance. Vendre par tranches évite d'avoir à le deviner.</p>
 <div class="tblw"><table class="tbl"><colgroup><col style="width:22%"><col style="width:78%"></colgroup>
 <tr><th>Tranche</th><th>Repère de sortie</th></tr>
-<tr><td>Premier tiers</td><td>Sur une résistance majeure, ou quand le cours dépasse la valeur estimée dans l'analyse.</td></tr>
+<tr><td>Premier tiers</td><td>Juste sous une résistance majeure, là où le titre a déjà calé auparavant.</td></tr>
 <tr><td>Deuxième tiers</td><td>Sur l'objectif suivant, ou dès les premiers signes de phase 3.</td></tr>
 <tr><td>Dernier tiers</td><td>Il court, avec un niveau de sortie remonté au fil de la hausse, par exemple sous la moyenne à 30 semaines.</td></tr>
 </table></div>
@@ -148,7 +151,7 @@
 <p>Quelques lignes par opération, rédigées <b>avant</b> l'ordre. Elles obligent à avoir une raison, un plan et une sortie, et permettent, six mois plus tard, de savoir si l'on a gagné pour les bonnes raisons.</p>
 <div class="conds">
 <div class="cond"><span class="cn">1</span><div><b>Pourquoi j'achète.</b> La thèse en une phrase, et le catalyseur attendu avec sa date.</div></div>
-<div class="cond"><span class="cn">2</span><div><b>Combien.</b> La taille calculée à partir du risque accepté, et la part du portefeuille que cela représente.</div></div>
+<div class="cond"><span class="cn">2</span><div><b>Combien.</b> Le poids de la ligne dans le portefeuille, et ce qu'elle coûte si j'ai tort.</div></div>
 <div class="cond"><span class="cn">3</span><div><b>Où j'ai tort.</b> Le niveau ou le fait qui invalide la thèse.</div></div>
 <div class="cond"><span class="cn">4</span><div><b>Où j'allège.</b> Les deux objectifs de sortie partielle.</div></div>
 <div class="cond"><span class="cn">5</span><div><b>Dans quelle enveloppe.</b> PEA, PEA-PME ou compte-titres, et pourquoi.</div></div>
@@ -158,16 +161,16 @@
 
 <div class="sec"><h2 class="stitle">Ce qu'il faut retenir</h2>
 <div class="conclu">
-<p>Une taille de ligne calculée avant d'acheter, en tenant compte du pire écart d'ouverture, des entrées et des sorties par morceaux, une lecture simple de la tendance et la bonne enveloppe limitent beaucoup les dégâts des inévitables erreurs.</p>
+<p>Un poids plafonné pour chaque ligne, réduit sur les dossiers binaires, des entrées et des sorties par morceaux, une lecture simple de la tendance et la bonne enveloppe limitent beaucoup les dégâts des inévitables erreurs.</p>
 <p>La règle de Weinstein tient en une ligne : on achète et on renforce au-dessus d'une moyenne à 30 semaines qui monte, on allège quand elle s'aplatit, et on ne renforce pas sous une moyenne qui baisse.</p>
 <p><b>Ma règle : je décide combien je peux perdre avant de me demander combien je peux gagner.</b></p>
 </div>
 <div class="pcgrid">
-<div><h4 class="pg">À faire</h4><ul><li>Calculer la taille avant d'acheter</li><li>Entrer et sortir en plusieurs fois</li><li>Renforcer ce qui monte, en phase 2</li><li>Récupérer sa mise sur les fortes hausses</li><li>Gérer activement dans le PEA</li></ul></div>
+<div><h4 class="pg">À faire</h4><ul><li>Plafonner le poids de chaque ligne</li><li>Entrer et sortir en plusieurs fois</li><li>Renforcer ce qui monte, en phase 2</li><li>Récupérer sa mise sur les fortes hausses</li><li>Gérer activement dans le PEA</li></ul></div>
 <div><h4 class="pr">À éviter</h4><ul><li>Moyenner à la baisse en phase 4</li><li>S'ancrer à son prix de revient</li><li>Une ligne trop lourde ou trop illiquide</li><li>Tout engager avant un événement binaire</li><li>Multiplier les allers-retours en compte-titres</li></ul></div>
 </div></div>
 
-<div class="abo"><p>Ce guide vous a été utile ?<small>Recevez les analyses et les guides suivants dès leur publication, gratuitement. Toutes mes analyses : <a class="abol" href="https://rabbittrader.fr">rabbittrader.fr</a></small></p><a class="abob" href="https://rabbittrader.substack.com/subscribe?utm_source=guide&utm_campaign=MM">S’abonner</a></div><footer class="foot">
+<div class="abo"><p>Ce guide vous a été utile ?<small>Recevez les prochaines analyses dès leur publication, gratuitement. Toutes mes analyses : <a class="abol" href="https://rabbittrader.fr">rabbittrader.fr</a></small></p><a class="abob" href="https://rabbittrader.substack.com/subscribe?utm_source=guide&utm_campaign=MM">S’abonner</a></div><footer class="foot">
 <h4>Sources</h4>
 <ul>
 <li>Stan Weinstein, <i>Secrets for Profiting in Bull and Bear Markets</i> (1988) : les quatre phases et la moyenne mobile à 30 semaines.</li>
@@ -176,7 +179,7 @@
 </ul>
 <h4>Notes de vérification</h4>
 <ul>
-<li><b>Ordres de grandeur.</b> Le risque de 1 à 2 % par ligne, le nombre de lignes et la répartition entre socle, cœur et satellite sont des repères de méthode, pas des règles : chacun les adapte à sa situation.</li>
+<li><b>Ordres de grandeur.</b> Les poids de 5 à 10 % par ligne, le nombre de lignes et la répartition entre socle, cœur et satellite sont des repères de méthode, pas des règles : chacun les adapte à sa situation.</li>
 <li><b>Fiscalité.</b> Taux et plafonds en vigueur au 18/12/2026 pour un résident fiscal français ; les cas particuliers (PEA ouverts avant 2018, non-résidents, option pour le barème) ne sont pas traités ici.</li>
 </ul>
 <p>Ne constitue pas un conseil en investissement. Investir comporte un risque de perte en capital.</p>
