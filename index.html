@@ -102,9 +102,9 @@ footer{margin-top:28px;border-top:1px solid var(--border);padding-top:14px;font-
  <img class="rab b" src="https://rabbittrader.fr/lapin-b.webp" alt="Lapin baissier" width="84" height="84" loading="lazy">
  <div class="right"><div class="note">6,2<small>/10</small></div><div class="bar"><i style="width:62%"></i></div><span class="lap b">Baissier</span></div>
  <div class="title">Les redevances décollent, le cours a de l'avance</div><div class="links"><a class="lk" href="https://rabbittrader.substack.com/p/medincell-les-redevances-decollent">Lire sur Substack</a><a class="lk2" href="/medincell-medcl-10-12-2026">Analyse complète</a></div></div><div class="card" onclick="if(!event.target.closest('a'))location.href='https://rabbittrader.substack.com/p/nanobiotix-deux-fast-track-un-seul'"><div><div class="name">Nanobiotix<small>NANO</small></div>
- <div class="meta"><span class="date">07/12/2026</span><a class="majb" href="/nanobiotix-nano-07-12-2026#mise-a-jour-18-12-2026">MAJ 18/12</a><span class="sect">Biotech et santé</span></div></div>
+ <div class="meta"><span class="date">07/12/2026</span><a class="majb" href="/nanobiotix-nano-07-12-2026#mise-a-jour-21-12-2026">MAJ 21/12</a><span class="sect">Biotech et santé</span></div></div>
  <img class="rab n" src="https://rabbittrader.fr/lapin-n.webp" alt="Lapin neutre" width="84" height="84" loading="lazy">
- <div class="right"><div class="note">4,8<small>/10</small></div><div class="bar"><i style="width:48%"></i></div><span class="lap n">Neutre</span></div>
+ <div class="right"><div class="note">4,9<small>/10</small></div><div class="bar"><i style="width:49%"></i></div><span class="lap n">Neutre</span></div>
  <div class="title">Deux Fast Track, un seul verdict en 2027</div><div class="links"><a class="lk" href="https://rabbittrader.substack.com/p/nanobiotix-deux-fast-track-un-seul">Lire sur Substack</a><a class="lk2" href="/nanobiotix-nano-07-12-2026">Analyse complète</a></div></div><div class="card" onclick="if(!event.target.closest('a'))location.href='https://rabbittrader.substack.com/p/egide-bollene-accelere'"><div><div class="name">Egide<small>ALGID</small></div>
  <div class="meta"><span class="date">07/12/2026</span><span class="sect">Tech, semi-conducteurs et télécoms</span></div></div>
  <img class="rab n" src="https://rabbittrader.fr/lapin-n.webp" alt="Lapin neutre" width="84" height="84" loading="lazy">
@@ -251,7 +251,7 @@ const A=[
 ['2026-12-18','Exel Industries','EXE','ind',3.8,'n','Le bas de cycle agricole, tout repose sur la restructuration','exel-industries-le-bas-de-cycle'],
 ['2026-12-14','Kalray','ALKAL','tech',4.7,'n','Le virage vers les licences, financé jusqu\'en septembre','kalray-le-virage-vers-les-licences'],
 ['2026-12-10','Medincell','MEDCL','bio',6.2,'b','Les redevances décollent, le cours a de l\'avance','medincell-les-redevances-decollent'],
-['2026-12-07','Nanobiotix','NANO','bio',4.8,'n','Deux Fast Track, un seul verdict en 2027','nanobiotix-deux-fast-track-un-seul'],
+['2026-12-07','Nanobiotix','NANO','bio',4.9,'n','Deux Fast Track, un seul verdict en 2027','nanobiotix-deux-fast-track-un-seul'],
 ['2026-12-07','Egide','ALGID','tech',4.3,'n','Bollène accélère, le bilan reste fragile','egide-bollene-accelere'],
 ['2026-12-04','Derichebourg','DBG','ind',6.1,'n','Un exercice record, un cours qui doute encore','derichebourg-un-exercice-record'],
 ['2026-12-03','Parrot','PARRO','ind',5.6,'n','Les drones militaires portent la croissance, le cours ne suit pas','parrot-les-drones-militaires-portent'],
@@ -286,7 +286,7 @@ const A=[
 ].map(r=>({d:r[0],nom:r[1],tk:r[2],s:r[3],note:r[4],lap:r[5],t:r[6],u:P+r[7],f:F[r[7]]?'/'+F[r[7]]:'',ex:r[8]||[]}));
 const LAP={h:'Haussier',n:'Neutre',b:'Baissier',x:'Avant le lapin'};
 let sort='date',lap='all',q='';
-const MJ={PARRO:'2026-12-10',SOI:'2026-12-14',AL2SI:'2026-12-17',NANO:'2026-12-18'};
+const MJ={PARRO:'2026-12-10',SOI:'2026-12-14',AL2SI:'2026-12-17',NANO:'2026-12-21'};
 const fr=d=>d.split('-').reverse().join('/');
 const nf=n=>n.toFixed(1).replace('.',',');
 function card(a){
